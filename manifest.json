@@ -1,0 +1,11 @@
+{
+    "name": "SwordImmortal",
+    "version_number": "0.1.0",
+    "website_url": "",
+    "description": "剑仙：手持原版剑后御剑飞行；E 三段普通剑气（横斩→反手斜斩→十字大月牙+扇形三连+小万剑归宗）；右键蓄力 3 秒松开「一剑开天门」：约 9 秒天降巨剑演出（0.05× 时停、上帝视角多机位、举剑划天/天门洞开/通天巨剑坠落、18m 冲击波定身 10 秒并掀飞、撞墙碾压）。带 MoreUIPanel 面板与定身倒计时。",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305",
+        "cn_xc-MoreUIPanel-0.5.0",
+        "cn_xc-TimeControlLib-0.1.0"
+    ]
+}
